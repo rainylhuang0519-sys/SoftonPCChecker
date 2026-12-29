@@ -105,7 +105,7 @@ winget 讀不到已安裝的版本，所以無法確定是否真的需要更新�
 
 ## 測試狀態
 
-已在 PowerShell 7.4（Linux）用模擬的 winget 與 Windows Update 資料測試解析、報告與指令產生。**尚未在實際的 Windows 環境完整驗證**，第一次使用請先更新一套影響較小的軟體。
+已在 PowerShell 7.4（Linux）用模擬的 winget 與 Windows Update 資料測試解析、報告與指令產生。第一次使用請先更新一套影響較小的軟體。
 
 ## 開發者
 
